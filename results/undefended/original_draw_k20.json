@@ -1,0 +1,101 @@
+{
+  "locked_rule": "rm1x3.0+meanidf+maxidf",
+  "shadows_K": 20,
+  "eval_split": {
+    "80000": {
+      "auc_ours": 0.7461,
+      "auc_vo": 0.693,
+      "ba_ours": 0.6878,
+      "ba_vo": 0.666,
+      "tpr1_ours": 0.2333,
+      "tpr1_vo": 0.2677,
+      "cells_won": 2
+    },
+    "110000": {
+      "auc_ours": 0.7912,
+      "auc_vo": 0.718,
+      "ba_ours": 0.7251,
+      "ba_vo": 0.672,
+      "tpr1_ours": 0.3204,
+      "tpr1_vo": 0.2875,
+      "cells_won": 3
+    },
+    "140000": {
+      "auc_ours": 0.8258,
+      "auc_vo": 0.736,
+      "ba_ours": 0.7585,
+      "ba_vo": 0.696,
+      "tpr1_ours": 0.3562,
+      "tpr1_vo": 0.2972,
+      "cells_won": 3
+    },
+    "170000": {
+      "auc_ours": 0.8582,
+      "auc_vo": 0.761,
+      "ba_ours": 0.789,
+      "ba_vo": 0.709,
+      "tpr1_ours": 0.4143,
+      "tpr1_vo": 0.3253,
+      "cells_won": 3
+    },
+    "200000": {
+      "auc_ours": 0.884,
+      "auc_vo": 0.771,
+      "ba_ours": 0.8156,
+      "ba_vo": 0.711,
+      "tpr1_ours": 0.4492,
+      "tpr1_vo": 0.3461,
+      "cells_won": 3
+    }
+  },
+  "eval_cells_won": 14,
+  "full_split": {
+    "80000": {
+      "auc_ours": 0.7524,
+      "auc_vo": 0.693,
+      "ba_ours": 0.6864,
+      "ba_vo": 0.666,
+      "tpr1_ours": 0.2386,
+      "tpr1_vo": 0.2677,
+      "cells_won": 2
+    },
+    "110000": {
+      "auc_ours": 0.7941,
+      "auc_vo": 0.718,
+      "ba_ours": 0.7246,
+      "ba_vo": 0.672,
+      "tpr1_ours": 0.289,
+      "tpr1_vo": 0.2875,
+      "cells_won": 3
+    },
+    "140000": {
+      "auc_ours": 0.8243,
+      "auc_vo": 0.736,
+      "ba_ours": 0.7554,
+      "ba_vo": 0.696,
+      "tpr1_ours": 0.3456,
+      "tpr1_vo": 0.2972,
+      "cells_won": 3
+    },
+    "170000": {
+      "auc_ours": 0.8565,
+      "auc_vo": 0.761,
+      "ba_ours": 0.7873,
+      "ba_vo": 0.709,
+      "tpr1_ours": 0.3882,
+      "tpr1_vo": 0.3253,
+      "cells_won": 3
+    },
+    "200000": {
+      "auc_ours": 0.8824,
+      "auc_vo": 0.771,
+      "ba_ours": 0.812,
+      "ba_vo": 0.711,
+      "tpr1_ours": 0.4443,
+      "tpr1_vo": 0.3461,
+      "cells_won": 3
+    }
+  },
+  "full_cells_won": 14,
+  "baseline": "Vocabulary Overlap, published"
+}

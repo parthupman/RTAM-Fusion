@@ -1,0 +1,251 @@
+{
+  "min_count_defense": {
+    "cells_won": 15,
+    "by_nmin": {
+      "32": {
+        "80000": {
+          "auc_ours": 0.8228,
+          "auc_vo": 0.663,
+          "ba_ours": 0.7535,
+          "tpr1_ours": 0.1549,
+          "rule": "meanidf",
+          "win": true
+        },
+        "110000": {
+          "auc_ours": 0.8602,
+          "auc_vo": 0.699,
+          "ba_ours": 0.7951,
+          "tpr1_ours": 0.1496,
+          "rule": "meanidf",
+          "win": true
+        },
+        "140000": {
+          "auc_ours": 0.8796,
+          "auc_vo": 0.718,
+          "ba_ours": 0.8152,
+          "tpr1_ours": 0.1447,
+          "rule": "rm32",
+          "win": true
+        },
+        "170000": {
+          "auc_ours": 0.8778,
+          "auc_vo": 0.736,
+          "ba_ours": 0.8106,
+          "tpr1_ours": 0.1462,
+          "rule": "rm32",
+          "win": true
+        },
+        "200000": {
+          "auc_ours": 0.8774,
+          "auc_vo": 0.746,
+          "ba_ours": 0.8115,
+          "tpr1_ours": 0.1457,
+          "rule": "rm32",
+          "win": true
+        }
+      },
+      "48": {
+        "80000": {
+          "auc_ours": 0.825,
+          "auc_vo": 0.663,
+          "ba_ours": 0.7547,
+          "tpr1_ours": 0.1559,
+          "rule": "meanidf",
+          "win": true
+        },
+        "110000": {
+          "auc_ours": 0.843,
+          "auc_vo": 0.697,
+          "ba_ours": 0.7747,
+          "tpr1_ours": 0.1331,
+          "rule": "meanidf",
+          "win": true
+        },
+        "140000": {
+          "auc_ours": 0.8251,
+          "auc_vo": 0.714,
+          "ba_ours": 0.7612,
+          "tpr1_ours": 0.1438,
+          "rule": "rm32",
+          "win": true
+        },
+        "170000": {
+          "auc_ours": 0.8216,
+          "auc_vo": 0.717,
+          "ba_ours": 0.7559,
+          "tpr1_ours": 0.152,
+          "rule": "rm32",
+          "win": true
+        },
+        "200000": {
+          "auc_ours": 0.8205,
+          "auc_vo": 0.734,
+          "ba_ours": 0.7532,
+          "tpr1_ours": 0.1471,
+          "rule": "rm32",
+          "win": true
+        }
+      },
+      "64": {
+        "80000": {
+          "auc_ours": 0.8224,
+          "auc_vo": 0.663,
+          "ba_ours": 0.7544,
+          "tpr1_ours": 0.1525,
+          "rule": "meanidf",
+          "win": true
+        },
+        "110000": {
+          "auc_ours": 0.7879,
+          "auc_vo": 0.685,
+          "ba_ours": 0.7215,
+          "tpr1_ours": 0.1331,
+          "rule": "meanidf",
+          "win": true
+        },
+        "140000": {
+          "auc_ours": 0.7699,
+          "auc_vo": 0.699,
+          "ba_ours": 0.713,
+          "tpr1_ours": 0.1549,
+          "rule": "rm32",
+          "win": true
+        },
+        "170000": {
+          "auc_ours": 0.7683,
+          "auc_vo": 0.707,
+          "ba_ours": 0.712,
+          "tpr1_ours": 0.151,
+          "rule": "rm32",
+          "win": true
+        },
+        "200000": {
+          "auc_ours": 0.7681,
+          "auc_vo": 0.717,
+          "ba_ours": 0.7108,
+          "tpr1_ours": 0.1544,
+          "rule": "rm32",
+          "win": true
+        }
+      }
+    }
+  },
+  "size_conditioned_defense": {
+    "n_min": 64,
+    "cells_won": 15,
+    "by_bin": {
+      "[0,400)": {
+        "80000": {
+          "auc_ours": 0.7304,
+          "auc_vo": 0.646,
+          "n_members": 2332,
+          "rule": "meanidf",
+          "win": true
+        },
+        "110000": {
+          "auc_ours": 0.7785,
+          "auc_vo": 0.662,
+          "n_members": 2332,
+          "rule": "meanidf",
+          "win": true
+        },
+        "140000": {
+          "auc_ours": 0.8161,
+          "auc_vo": 0.677,
+          "n_members": 2332,
+          "rule": "meanidf",
+          "win": true
+        },
+        "170000": {
+          "auc_ours": 0.7994,
+          "auc_vo": 0.683,
+          "n_members": 2332,
+          "rule": "meanidf",
+          "win": true
+        },
+        "200000": {
+          "auc_ours": 0.7512,
+          "auc_vo": 0.694,
+          "n_members": 2332,
+          "rule": "rm32",
+          "win": true
+        }
+      },
+      "[400,800)": {
+        "80000": {
+          "auc_ours": 0.7865,
+          "auc_vo": 0.703,
+          "n_members": 626,
+          "rule": "meanidf",
+          "win": true
+        },
+        "110000": {
+          "auc_ours": 0.846,
+          "auc_vo": 0.731,
+          "n_members": 626,
+          "rule": "meanidf",
+          "win": true
+        },
+        "140000": {
+          "auc_ours": 0.8807,
+          "auc_vo": 0.751,
+          "n_members": 626,
+          "rule": "meanidf",
+          "win": true
+        },
+        "170000": {
+          "auc_ours": 0.8468,
+          "auc_vo": 0.761,
+          "n_members": 626,
+          "rule": "meanidf",
+          "win": true
+        },
+        "200000": {
+          "auc_ours": 0.8187,
+          "auc_vo": 0.772,
+          "n_members": 626,
+          "rule": "rm32",
+          "win": true
+        }
+      },
+      "[800,1200]": {
+        "80000": {
+          "auc_ours": 0.7824,
+          "auc_vo": 0.712,
+          "n_members": 271,
+          "rule": "meanidf",
+          "win": true
+        },
+        "110000": {
+          "auc_ours": 0.827,
+          "auc_vo": 0.743,
+          "n_members": 271,
+          "rule": "meanidf",
+          "win": true
+        },
+        "140000": {
+          "auc_ours": 0.8681,
+          "auc_vo": 0.768,
+          "n_members": 271,
+          "rule": "meanidf",
+          "win": true
+        },
+        "170000": {
+          "auc_ours": 0.8462,
+          "auc_vo": 0.795,
+          "n_members": 271,
+          "rule": "meanidf",
+          "win": true
+        },
+        "200000": {
+          "auc_ours": 0.8052,
+          "auc_vo": 0.797,
+          "n_members": 271,
+          "rule": "meanidf",
+          "win": true
+        }
+      }
+    }
+  },
+  "baseline": "Vocabulary Overlap under defense, published"
+}
